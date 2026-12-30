@@ -263,7 +263,7 @@ The table shows the newest 252. The whole list is in [jobs.csv](jobs.csv).
 
 ## About the data
 
-Jobs are picked by words in the title, and places are read from the ad, so a few may not fit. Pay is shown only where the employer publishes it. A job can close after the list was made.
+This list is made automatically every day. Jobs are picked by words in the title, and places are read from the ad, so a few may not fit. Pay is shown only where the employer publishes it. A job can close after the list was made.
 
 Need all 566,649 jobs, other countries or fresh data by API? [CropLimits Jobs API](https://croplimits.com/jobs-api?ref=github) has a free key.
 
